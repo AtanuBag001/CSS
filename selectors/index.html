@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <style>
+        /* element selector */
+         div {
+            background-color: red;
+        } 
+         /* class selector */
+         .red{
+            background-color: rgb(54, 176, 185);
+         }
+
+         /* Id selector */
+         #green{
+            background-color: blue;
+         }
+        /* child selector */
+        /* it only works if the para tag is inside a div but if the para tag is inside of another tag which is inside of div then it will not work */
+        /* we used para and div for an example it works same on others   */
+         div > p {
+            color:rgb(40, 28, 153);
+            background-color: brown;
+         }
+      /* descendant selector */
+      /* it works if the para tag inside a div , doesn't matter if the para tag is in another tag which is inside of div */
+      div p{
+           color: bisque;
+           background-color: blueviolet;
+      }
+      /* universal selector */
+      * {
+        margin: 0;
+        padding: 0%;
+      }
+
+      /* pseudo selector */
+      /* a:visited Selects a link that the user has already visited (clicked before). */
+      a:visited{
+        color: rgb(9, 165, 14);
+      }
+      /* a:link Selects an unvisited link. */
+/* Example: A link that the user has not clicked yet. */
+      a:link{
+    color: rgb(233, 25, 170);
+      }
+/* a:active Selects a link while the user is clicking or pressing it. */
+      a:active{
+        color: RED;
+      }
+      /* It is used to change the style of a link when the mouse pointer moves over it. */
+/* The effect disappears when the mouse moves away. */
+      a:hover {
+       background-color:blue;
+    }
+
+    /* :first-child is a CSS pseudo-class that selects an element only if it is the first child of its parent. */
+    p:first-child{
+        background-color: rgb(204, 226, 43);
+    }
+
+    </style>
+    
+</head>
+
+<body>
+    <main class = "one">
+      <p>i am first child </p>
+      <p>i am second child</p>
+    </main>
+    <div class = "red">
+        I am a div
+        <p>
+            i am para inside a div 
+        </p>
+    </div>
+    <div class = "red">
+        I am a div
+        <article>
+        <p>
+            i am para inside a article tag which is inside of div 
+        </p>
+    </article>
+    </div>
+    <div>
+       I am another div
+    </div>
+    <div id = "green">
+      I am a div too
+    </div>
+    <a href="https://www.google.com">Go to google</a>
+    <a href="https://www.facebook.com">Go to facebook</a>
+</body>
+
+</html>
