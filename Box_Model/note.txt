@@ -1,0 +1,93 @@
+ CSS Box Model:
+The CSS Box Model describes how every HTML element is displayed as a rectangular box.
+It has 4 parts:
+Content: The actual text or image inside the element.
+Padding: Space between content and border.
+Border: The line surrounding the padding and content.
+Margin: Space outside the border, between elements.
+Box Model order (inside to outside): Content → Padding → Border → Margin..  
+Total Width = Content Width + Left/Right Padding + Left/Right Border + Left/Right Margin
+
+Total Height = Content Height + Top/Bottom Padding + Top/Bottom Border + Top/Bottom Margin
+Example:
+css
+.box {
+  width: 200px;
+  height: 100px;
+  padding: 20px;
+  border: 5px solid black;
+  margin: 10px;
+  box-sizing: content-box;
+}
+Width Calculation:
+Content = 200px
+Padding = 20 + 20 = 40px
+Border = 5 + 5 = 10px
+Margin = 10 + 10 = 20px
+Total Width = 200 + 40 + 10 + 20
+
+Total Width = 270px
+Height Calculation:
+
+Content = 100px
+Padding = 20 + 20 = 40px
+Border = 5 + 5 = 10px
+Margin = 10 + 10 = 20px
+Total Height = 100 + 40 + 10 + 20
+Total Height = 170px
+2. border-box
+In border-box, the given width and height already include content, padding, and border.
+Only margin is added outside.
+
+Formula:
+Total Width = Specified Width + Left/Right Margin
+Total Height = Specified Height + Top/Bottom Margin
+
+Example:
+css
+.box {
+  width: 200px;
+  height: 100px;
+  padding: 20px;
+  border: 5px solid black;
+  margin: 10px;
+  box-sizing: border-box;
+}
+Width Calculation:
+Specified Width = 200px
+Padding = Included
+Border = Included
+Margin = 10 + 10 = 20px
+Total Width = 200 + 20
+Total Width = 220px
+Height Calculation:
+Specified Height = 100px
+Padding = Included
+Border = Included
+Margin = 10 + 10 = 20px
+Total Height = 100 + 20
+
+CSS Margin Collapse
+
+Margin collapse happens when the vertical margins of two block elements combine into one margin instead of adding together.
+
+Example:
+css
+.box1 {
+  margin-bottom: 50px;
+}
+.box2 {
+  margin-top: 30px;
+}
+
+Expected gap = 50 + 30 = 80px
+
+Actual gap = 50px (larger margin wins).
+Important Rules:
+Happens between vertical margins, not horizontal margins.
+Happens between two sibling elements.
+Can happen between a parent and its first or last child.
+Between positive margins, the larger margin is applied.
+Equal margins collapse into one margin.
+Positive and negative margins are combined.
+Margins of flex and grid items do not collapse.
