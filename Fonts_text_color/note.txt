@@ -1,0 +1,131 @@
+Font properties in CSS are used to control the appearance of text on a webpage. They determine the font type, size, thickness, style, spacing, and other visual characteristics. CSS provides the following important font properties:
+
+1. font-family
+Specifies the typeface (font design) used for text.
+css
+p {
+  font-family: Arial, sans-serif;
+}
+Examples: Arial, Georgia, Times New Roman, Verdana.
+Important points:
+
+You can specify multiple fonts as fallback options.
+The browser tries fonts from left to right.
+Use quotation marks for font names containing spaces.
+Generic families include serif, sans-serif, monospace, cursive, and fantasy.
+
+2. font-size
+Controls the size of text.
+css
+h1 {
+  font-size: 32px;
+}
+p {
+  font-size: 18px;
+}
+Common values and units:
+
+px: Fixed CSS length unit.
+em: Relative to the inherited font size.
+rem: Relative to the root HTML font size.
+%: Percentage of the inherited font size.
+vw: Relative to viewport width.
+Example: If the root font size is 16px, 2rem = 32px.
+
+3. font-weight
+Controls the thickness or boldness of text.
+css
+h1 {
+  font-weight: bold;
+}
+p {
+  font-weight: 400;
+}
+Values:
+
+100: Thin
+200: Extra light
+300: Light
+400: Normal
+500: Medium
+600: Semi-bold
+700: Bold
+800: Extra bold
+900: Black/Heavy
+Important: normal = 400 and bold = 700. The selected font must support the requested weight for it to display accurately.
+
+4. font-style
+Controls the style or slant of text.
+css
+p {
+  font-style: italic;
+}
+Values:
+
+normal: Normal text.
+italic: Uses an italic typeface, if available.
+oblique: Slants the normal typeface.
+Difference: Italic usually has specially designed letter shapes, whereas oblique usually slants existing letter shapes.
+
+5. font-variant
+Controls special variations in text, such as small capital letters.
+css
+p {
+  font-variant: small-caps;
+}
+Values:
+
+normal: Default appearance.
+small-caps: Displays lowercase letters as smaller uppercase letters.
+Example: The word Hello appears approximately as small capital letters, with the original uppercase letter remaining larger.
+
+6. line-height
+Controls the vertical distance between lines of text.
+css
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+Here, line-height = 16 × 1.5 = 24px.
+Values: normal, 1, 1.5, 2, 24px.
+Important points:
+
+A higher value creates more vertical space between lines.
+Unitless values such as 1.5 are commonly recommended.
+Helps improve paragraph readability.
+
+7. font-stretch
+Controls how wide or narrow characters appear, provided the font supports the requested width.
+css
+p {
+  font-stretch: condensed;
+}
+Common values: ultra-condensed, condensed, normal, expanded, ultra-expanded.
+
+8. font-size-adjust
+Helps maintain the perceived size of text when a fallback font is used.
+css
+p {
+  font-size-adjust: 0.5;
+}
+It is useful when different fonts have different character proportions.
+
+9. font-kerning
+Controls spacing adjustments between specific pairs of letters to improve their visual appearance.
+css
+h1 {
+  font-kerning: normal;
+}
+Values: auto, normal, none.
+
+10. font-optical-sizing
+Controls whether a variable font can automatically adjust its design according to the displayed font size.
+css
+h1 {
+  font-optical-sizing: auto;
+}
+Values:
+
+auto: Enables optical sizing.
+none: Disables optical sizing.
+This works with fonts that support optical sizing.

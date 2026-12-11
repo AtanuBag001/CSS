@@ -1,0 +1,71 @@
+RGB and RGBA are color models used in CSS to define colors. They allow us to create different colors by combining red, green and blue values.
+1. RGB in CSS
+RGB stands for Red, Green, Blue.
+It uses three values to create a color:
+- R (Red): Controls the amount of red.
+- G (Green): Controls the amount of green.
+- B (Blue): Controls the amount of blue.
+  Syntax:
+selector {
+    color: rgb(red, green, blue);
+}
+
+
+Important Points:
+- Each value ranges from 0 to 255.
+- 0 means no intensity of that color.
+- 255 means maximum intensity of that color.
+- By mixing these three colors, we can create different colors.
+  Examples:
+h1 {
+    color: rgb(255, 0, 0); /* Red */
+}
+p {
+    color: rgb(0, 255, 0); /* Green */
+}
+h2 {
+    color: rgb(0, 0, 255); /* Blue */
+}
+div {
+    background-color: rgb(0, 0, 0); /* Black */
+}
+body {
+    background-color: rgb(255, 255, 255); /* White */
+}
+
+
+Some Common RGB Colors:
+Color	RGB Value
+Red	rgb(255, 0, 0)
+Green	rgb(0, 255, 0)
+Blue	rgb(0, 0, 255)
+Black	rgb(0, 0, 0)
+White	rgb(255, 255, 255)
+Yellow	rgb(255, 255, 0)
+Purple	rgb(128, 0, 128)
+
+2. RGBA in CSS
+RGBA stands for Red, Green, Blue, Alpha.
+It works like RGB but includes one additional value called Alpha, which controls transparency (opacity).
+Syntax:
+selector {
+    color: rgba(red, green, blue, alpha);
+}
+
+
+Important Points:
+- Red, Green and Blue values range from 0 to 255.
+- Alpha ranges from 0 to 1.
+- 0 = Completely transparent.
+- 0.5 = 50% opacity (50% transparent).
+- 1 = Completely opaque (no transparency).
+  Example:
+.box1 {
+    background-color: rgba(255, 0, 0, 1);
+}
+.box2 {
+    background-color: rgba(255, 0, 0, 0.5);
+}
+.box3 {
+    background-color: rgba(255, 0, 0, 0.2);
+}
